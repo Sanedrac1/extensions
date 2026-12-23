@@ -22206,9 +22206,9 @@
         "name": "Catharsis World",
         "packageName": "eu.kanade.tachiyomi.extension.es.catharsisworld",
         "resources": {
-          "apkUrl": "https://github.com/Sanedrac1/extensions/releases/download/d519dbd/tachiyomi-es.catharsisworld-v1.6.9.apk",
+          "apkUrl": "https://github.com/Sanedrac1/extensions/releases/download/41f7fa1/tachiyomi-es.catharsisworld-v1.6.9.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/Sanedrac1/extensions-source@main/src/es/catharsisworld/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/Sanedrac1/extensions/releases/download/d519dbd/tachiyomi-es.catharsisworld-v1.6.9.jar"
+          "jarUrl": "https://github.com/Sanedrac1/extensions/releases/download/41f7fa1/tachiyomi-es.catharsisworld-v1.6.9.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106009",
@@ -24406,13 +24406,13 @@
         "name": "Aedex",
         "packageName": "eu.kanade.tachiyomi.extension.es.templescanesp",
         "resources": {
-          "apkUrl": "https://github.com/Sanedrac1/extensions/releases/download/b0b2d02/tachiyomi-es.templescanesp-v1.6.98.apk",
+          "apkUrl": "https://github.com/Sanedrac1/extensions/releases/download/41f7fa1/tachiyomi-es.templescanesp-v1.6.99.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/Sanedrac1/extensions-source@main/src/es/aedex/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/Sanedrac1/extensions/releases/download/b0b2d02/tachiyomi-es.templescanesp-v1.6.98.jar"
+          "jarUrl": "https://github.com/Sanedrac1/extensions/releases/download/41f7fa1/tachiyomi-es.templescanesp-v1.6.99.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106098",
-        "versionName": "1.6.98",
+        "versionCode": "106099",
+        "versionName": "1.6.99",
         "contentWarning": "CONTENT_WARNING_NSFW",
         "sources": [
           {
