@@ -24406,13 +24406,13 @@
         "name": "Aedex",
         "packageName": "eu.kanade.tachiyomi.extension.es.templescanesp",
         "resources": {
-          "apkUrl": "https://github.com/Sanedrac1/extensions/releases/download/a6efb0e/tachiyomi-es.templescanesp-v1.6.101.apk",
+          "apkUrl": "https://github.com/Sanedrac1/extensions/releases/download/495fb9c/tachiyomi-es.templescanesp-v1.6.103.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/Sanedrac1/extensions-source@main/src/es/aedex/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/Sanedrac1/extensions/releases/download/a6efb0e/tachiyomi-es.templescanesp-v1.6.101.jar"
+          "jarUrl": "https://github.com/Sanedrac1/extensions/releases/download/495fb9c/tachiyomi-es.templescanesp-v1.6.103.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106101",
-        "versionName": "1.6.101",
+        "versionCode": "106103",
+        "versionName": "1.6.103",
         "contentWarning": "CONTENT_WARNING_NSFW",
         "sources": [
           {
