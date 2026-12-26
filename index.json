@@ -24457,13 +24457,13 @@
         "name": "Ikigai Mangas",
         "packageName": "eu.kanade.tachiyomi.extension.es.ikigaimangas",
         "resources": {
-          "apkUrl": "https://github.com/Sanedrac1/extensions/releases/download/582b1e5-1/tachiyomi-es.ikigaimangas-v1.6.48.apk",
+          "apkUrl": "https://github.com/Sanedrac1/extensions/releases/download/e6c56a2/tachiyomi-es.ikigaimangas-v1.6.49.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/Sanedrac1/extensions-source@main/src/es/ikigaimangas/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/Sanedrac1/extensions/releases/download/582b1e5-1/tachiyomi-es.ikigaimangas-v1.6.48.jar"
+          "jarUrl": "https://github.com/Sanedrac1/extensions/releases/download/e6c56a2/tachiyomi-es.ikigaimangas-v1.6.49.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106048",
-        "versionName": "1.6.48",
+        "versionCode": "106049",
+        "versionName": "1.6.49",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
